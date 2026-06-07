@@ -1,0 +1,11 @@
+{
+    "name": "naghul/user-auth-portal",
+    "description": "User Authentication Portal with MySQL, MongoDB, and Redis",
+    "require": {
+        "predis/predis": "^2.2",
+        "mongodb/mongodb": "^1.16"
+    },
+    "config": {
+        "disable-tls": true
+    }
+}

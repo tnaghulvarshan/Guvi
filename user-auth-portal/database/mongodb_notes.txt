@@ -1,0 +1,17 @@
+MongoDB Notes for User Authentication Portal
+
+Database Name: user_auth_portal
+Collection Name: profiles
+
+Document Structure Example:
+{
+  "_id": ObjectId("..."),
+  "user_id": 1, // References MySQL users.id
+  "age": 22,
+  "dob": "2004-05-15",
+  "contact": "+1234567890",
+  "address": "123 Tech Street, Silicon Valley",
+  "updated_at": ISODate("...")
+}
+
+The application automatically handles the creation of documents in this collection using the 'upsert' method when a user updates their profile.
